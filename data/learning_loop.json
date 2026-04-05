@@ -40,5 +40,186 @@
         "status": "pending",
         "outcome": null,
         "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Best traders for NBA predictions",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "niche": "General",
+            "niche_confidence": 0.5
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Best traders for crypto and politics",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "niche": "General",
+            "niche_confidence": 0.5
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "niche": "General",
+            "niche_confidence": 0.5
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "total_score": 635.0,
+            "match_count": 0,
+            "detected_niches": [
+                "General"
+            ]
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "total_score": 635.0,
+            "match_count": 0,
+            "detected_niches": [
+                "General"
+            ]
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "total_score": 635.0,
+            "match_count": 0,
+            "detected_niches": [
+                "General"
+            ]
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "total_score": 635.0,
+            "match_count": 0,
+            "detected_niches": [
+                "General"
+            ]
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "name": "Comparison",
+            "wallet": "0x000"
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Who is better: high ROI traders or high accuracy traders?",
+        "recommended_trader": {
+            "name": "Comparison",
+            "wallet": "0x000"
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
     }
 ]

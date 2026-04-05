@@ -8,7 +8,7 @@ OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
 APIFY_API_TOKEN = os.getenv("APIFY_API_TOKEN")
 
 # Model Configuration
-DEFAULT_MODEL = "openrouter/auto"
+DEFAULT_MODEL = "meta-llama/llama-3-8b-instruct:free"
 
 # Paths
 DATA_DIR = os.path.join(os.getcwd(), "data")

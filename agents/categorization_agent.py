@@ -6,10 +6,11 @@ class CategorizationAgent(EventEmitter):
     def __init__(self, model: str = None):
         super().__init__()
         self.agent = AIAgent(
-            system_prompt="""Categorize prediction market traders into niches based on their trade history.
-Categories: NBA, Politics, Weather, Crypto.
-Return a simple JSON like: {"category": "nba", "confidence": 0.8}
-Only return the JSON."""
+            system_prompt="""Categorize prediction market queries and traders into niches.
+            Return a JSON object with a list of categories.
+            Example: {"categories": ["Politics", "Crypto"], "confidence": 0.95}
+            Common niches: NBA, Politics, Weather, Crypto, General.
+            Do NOT include any text before or after the JSON."""
         )
         
         # Propagate events
@@ -33,9 +34,9 @@ Only return the JSON."""
                     return json.loads(json_match.group())
                 except:
                     pass
-            return {"category": "General", "confidence": 0.5}
+            return {"categories": ["General"], "confidence": 0.5}
         except Exception as e:
-            return {"category": "General", "error": str(e)}
+            return {"categories": ["General"], "error": str(e)}
 
 # Simple usage
 if __name__ == "__main__":

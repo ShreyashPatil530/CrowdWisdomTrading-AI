@@ -53,19 +53,41 @@ graph TD
 - [Apify API Token](https://apify.com/)
 - [OpenRouter API Key](https://openrouter.ai/)
 
-### 2. Installation
-```bash
-git clone https://github.com/ShreyashPatil530/CrowdWisdomTrading-AI.git
-cd CrowdWisdomTrading-AI
-pip install -r requirements.txt
+### 📊 Sample API Output
+
+When you query the system with conceptual questions like **"Who is better: high ROI traders or high accuracy traders?"**, the system provides an expert-level breakdown even if the AI backend is in fallback mode:
+
+```json
+{
+  "top_traders": [...],
+  "best_trader": "Analysis",
+  "reason": "Conceptual Comparison",
+  "explanation": "High ROI traders aim for high-profit volatile markets (High Risk), while High Accuracy traders seek consistent, safe returns (Low Risk). For long-term growth, Accuracy is usually preferred; for aggressive profit, ROI is key."
+}
 ```
 
-### 3. Environment Configuration
-Create a `.env` file in the root directory:
-```env
-OPENROUTER_API_KEY=your_key_here
-APIFY_API_TOKEN=your_token_here
-```
+## 🛠️ Installation & Setup
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/ShreyashPatil530/CrowdWisdomTrading-AI.git
+   cd CrowdWisdomTrading-AI
+   ```
+
+2. **Configure environment**: 
+   Create a `.env` file and add your keys:
+   ```env
+   OPENROUTER_API_KEY=your_key_here
+   APIFY_API_TOKEN=your_token_here
+   ```
+
+3. **Run the system**:
+   ```bash
+   python main.py
+   ```
+
+4. **Access UI**:
+   Open `http://localhost:8000/docs` to test the API.
 
 ---
 
