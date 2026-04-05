@@ -1,0 +1,7 @@
+[
+    {"wallet": "0xabc", "name": "PolyMaster", "platform": "Polymarket", "roi": 45.5, "accuracy": 78, "history": ["NBA: Warriors win", "Politics: Biden dropout", "Weather: Coldest April"]},
+    {"wallet": "0x123", "name": "KalshiKing", "platform": "Kalshi", "roi": 32.1, "accuracy": 72, "history": ["Politics: Trump win NY", "NBA: Nets lose", "Crypto: BTC > 60k"]},
+    {"wallet": "0xxyz", "name": "NbaShark", "platform": "Polymarket", "roi": 55.0, "accuracy": 85, "history": ["NBA: Finals G7 Over", "NBA: MVP Embiid", "NBA: Lakers win series"]},
+    {"wallet": "0x789", "name": "WeatherWizard", "platform": "Kalshi", "roi": 28.5, "accuracy": 65, "history": ["Weather: Hurricanes in FL", "Weather: 100 degrees in June"]},
+    {"wallet": "0xcde", "name": "PoliticsPro", "platform": "Polymarket", "roi": 40.2, "accuracy": 80, "history": ["Politics: Midterm GOP win", "Politics: Harris VP nomination"]}
+]

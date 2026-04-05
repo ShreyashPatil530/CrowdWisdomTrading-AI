@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+requests
+faiss-cpu
+chromadb
+python-dotenv
+openai
+apify-client
+numpy
+pydantic
+sentence-transformers
+pyee

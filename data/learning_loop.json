@@ -1,0 +1,44 @@
+[
+    {
+        "query": "Best traders for politics",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "niche": "NBA",
+            "niche_confidence": 0.95
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    },
+    {
+        "query": "Best traders for NBA predictions",
+        "recommended_trader": {
+            "wallet": "0xxyz",
+            "name": "NbaShark",
+            "platform": "Polymarket",
+            "roi": 55.0,
+            "accuracy": 85,
+            "history": [
+                "NBA: Finals G7 Over",
+                "NBA: MVP Embiid",
+                "NBA: Lakers win series"
+            ],
+            "niche": "NBA",
+            "niche_confidence": 0.95
+        },
+        "context": [],
+        "status": "pending",
+        "outcome": null,
+        "trader_weight_adjustment": 0
+    }
+]
